@@ -22,8 +22,7 @@ export const PARENT_BRAND = {
     {
       name: "Puneet Kushwaha",
       role: "Founder & CEO, Verve Nova Technologies",
-      signaturePath:
-        "M8 38 C22 14, 42 6, 36 28 C31 44, 52 16, 68 26 C78 32, 92 18, 108 24 C122 29, 134 20, 152 25",
+      signatureImage: "/sign.png",
     },
   ],
 };

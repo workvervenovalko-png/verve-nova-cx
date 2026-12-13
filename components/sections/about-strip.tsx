@@ -34,28 +34,22 @@ export function AboutStrip() {
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between lg:col-span-5 lg:flex-col lg:items-start">
             {PARENT_BRAND.founders.map((founder, i) => (
               <div key={founder.name} className="space-y-1.5">
-                <svg
-                  viewBox="0 0 180 48"
-                  className="h-11 w-40 overflow-visible"
-                  fill="none"
-                  aria-hidden="true"
+                <motion.div
+                  initial={{ opacity: 0, clipPath: "inset(0 100% 0 0)" }}
+                  whileInView={{ opacity: 1, clipPath: "inset(0 0% 0 0)" }}
+                  viewport={{ once: true, amount: 0.6 }}
+                  transition={{
+                    duration: 0.95,
+                    delay: i * 0.15,
+                    ease: [0.22, 1, 0.36, 1],
+                  }}
                 >
-                  <motion.path
-                    d={founder.signaturePath}
-                    stroke="#111114"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    initial={{ pathLength: 0, opacity: 0.3 }}
-                    whileInView={{ pathLength: 1, opacity: 1 }}
-                    viewport={{ once: true, amount: 0.6 }}
-                    transition={{
-                      duration: 1.1,
-                      delay: i * 0.18,
-                      ease: [0.22, 1, 0.36, 1],
-                    }}
+                  <img
+                    src={founder.signatureImage}
+                    alt={`${founder.name} signature`}
+                    className="h-24 w-auto object-contain object-left -mb-1"
                   />
-                </svg>
+                </motion.div>
                 <p className="text-[14.5px] font-semibold tracking-[-0.01em] text-[#111114]">
                   {founder.name}
                 </p>
