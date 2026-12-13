@@ -23,16 +23,6 @@ export function Footer() {
       data-dark-section="true"
       className="relative overflow-hidden bg-[#0d0d10] text-white"
     >
-      {/* Subtle VNT Ambient Glow */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-0 h-[420px] w-[520px] rounded-full opacity-20 blur-[120px]"
-        style={{
-          background:
-            "radial-gradient(circle, rgba(37,99,235,0.65) 0%, rgba(124,58,237,0.45) 45%, transparent 72%)",
-        }}
-      />
-
       <div className="relative mx-auto max-w-[1380px] px-5 pt-20 pb-8 sm:px-8 lg:px-12 lg:pt-24">
         {/* Top Kyrik-Inspired Contact Row */}
         <div className="flex flex-col justify-between gap-12 border-b border-white/10 pb-16 lg:flex-row lg:items-center">
@@ -62,7 +52,7 @@ export function Footer() {
               <Link
                 href="/contact"
                 aria-label="Start a dedicated CX pod"
-                className="group relative inline-flex h-[84px] w-[84px] shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#0088ff] via-[#2563eb] to-[#7c3aed] shadow-[0_12px_34px_-8px_rgba(37,99,235,0.65)] transition-transform duration-300 hover:scale-105"
+                className="group relative inline-flex h-[84px] w-[84px] shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#0088ff] via-[#2563eb] to-[#7c3aed] transition-transform duration-300 hover:scale-105"
               >
                 <svg
                   viewBox="0 0 100 100"
@@ -90,23 +80,13 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Right Brand Monogram Emblem (Replaces mascot cleanly with VNT Logo Emblem) */}
+          {/* Right Brand Monogram Emblem (Bare crisp VNT mark, zero box or glow) */}
           <div className="hidden lg:flex lg:items-center lg:justify-end">
-            <div className="relative flex h-64 w-64 items-center justify-center rounded-[44px] border border-white/10 bg-white/[0.03] p-10 shadow-[0_24px_80px_-24px_rgba(37,99,235,0.35)]">
-              <div
-                aria-hidden="true"
-                className="absolute inset-4 rounded-[34px] opacity-35 blur-2xl"
-                style={{
-                  background:
-                    "linear-gradient(135deg, #0088ff 0%, #2563eb 50%, #7c3aed 100%)",
-                }}
-              />
-              <img
-                src="/vnt-logo.png"
-                alt="Verve Nova CX & BPO Brand Mark"
-                className="relative z-10 h-36 w-36 object-contain drop-shadow-[0_12px_28px_rgba(0,136,255,0.28)]"
-              />
-            </div>
+            <img
+              src="/vnt-logo.png"
+              alt="Verve Nova CX & BPO Brand Mark"
+              className="h-52 w-52 object-contain"
+            />
           </div>
         </div>
 
