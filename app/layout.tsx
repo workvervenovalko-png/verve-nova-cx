@@ -109,7 +109,11 @@ export default function RootLayout({
           "Back-Office CRM Hygiene",
           "White-Label Agency Support Pods",
         ],
-        sameAs: [PARENT_BRAND.parentUrl, "https://bpo.vervenovatech.com"],
+        sameAs: [
+          PARENT_BRAND.parentUrl,
+          "https://bpo.vervenovatech.com",
+          "https://www.linkedin.com/company/verve-nova-cx/",
+        ],
         contactPoint: [
           {
             "@type": "ContactPoint",

@@ -15,6 +15,10 @@
   ],
   "description": "Managed customer support, BPO outsourcing in Noida & Delhi NCR, omnichannel D2C WhatsApp/voice CX, COD verification, and engineering-backed Tier-1/Tier-2 tech support pods under Verve Nova Technologies.",
   "url": "https://cx.vervenovatech.com",
+  "sameAs": [
+    "https://vervenovatech.com",
+    "https://www.linkedin.com/company/verve-nova-cx/"
+  ],
   "logo": "https://cx.vervenovatech.com/vnt-logo.png",
   "version": "2.1.0",
   "parentOrganization": {

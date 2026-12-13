@@ -179,7 +179,7 @@ export function Footer() {
                   {PARENT_BRAND.phone}
                 </a>
               </li>
-              <li>
+              <li className="flex flex-wrap items-center gap-4">
                 <a
                   href={PARENT_BRAND.parentUrl}
                   target="_blank"
@@ -187,6 +187,15 @@ export function Footer() {
                   className="inline-flex items-center gap-1 text-white/65 transition-colors hover:text-white"
                 >
                   vervenovatech.com
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/verve-nova-cx/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-white/65 transition-colors hover:text-[#38bdf8]"
+                >
+                  LinkedIn
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               </li>

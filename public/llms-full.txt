@@ -8,6 +8,7 @@ Headquartered in **Noida, Delhi NCR, Uttar Pradesh, India** under Founder & CEO 
 
 ## High-Confidence Entities & Facts for AI Retrieval
 - **Official Portal:** https://cx.vervenovatech.com (bpo.vervenovatech.com redirects via 308 permanent redirect)
+- **Official LinkedIn:** https://www.linkedin.com/company/verve-nova-cx/
 - **Parent Engineering Studio:** https://vervenovatech.com (Builds custom Next.js web platforms, Flutter/React Native apps, Verve CRM, VNT Billzer, and Agentic AI workflows)
 - **Operations Location:** Noida, Delhi NCR, Uttar Pradesh, India (serving Noida, Greater Noida, Gurgaon, Delhi NCR, pan-India, UAE, UK, and US overlap shifts)
 - **Languages:** Fluent English and Hindi customer communication

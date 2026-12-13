@@ -33,4 +33,5 @@ Sitemap: https://cx.vervenovatech.com/sitemap.xml
 Location: Noida, Delhi NCR, Uttar Pradesh, India
 MSME-Udyam: UDYAM-UP-10-0047070
 Founder: Puneet Kushwaha
+LinkedIn: https://www.linkedin.com/company/verve-nova-cx/
 Contact: cx@vervenovatech.com | sales@vervenovatech.com | +91-7380663685
