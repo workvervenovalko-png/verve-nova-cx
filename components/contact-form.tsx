@@ -5,12 +5,28 @@ import { useSearchParams } from "next/navigation";
 import { CheckCircle2, Mail, Phone, ShieldCheck } from "lucide-react";
 import { PARENT_BRAND } from "@/lib/bpo-data";
 
+const COUNTRY_CODES = [
+  { label: "IN +91", value: "+91", name: "India" },
+  { label: "UAE +971", value: "+971", name: "United Arab Emirates" },
+  { label: "UK +44", value: "+44", name: "United Kingdom" },
+  { label: "US +1", value: "+1", name: "United States / Canada" },
+  { label: "SG +65", value: "+65", name: "Singapore" },
+  { label: "AU +61", value: "+61", name: "Australia" },
+  { label: "SA +966", value: "+966", name: "Saudi Arabia" },
+  { label: "QA +974", value: "+974", name: "Qatar" },
+  { label: "DE +49", value: "+49", name: "Germany" },
+  { label: "FR +33", value: "+33", name: "France" },
+  { label: "NL +31", value: "+31", name: "Netherlands" },
+  { label: "PH +63", value: "+63", name: "Philippines" },
+];
+
 export function ContactForm() {
   const searchParams = useSearchParams();
   const defaultPlan = searchParams.get("plan") || "microdose";
 
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
+  const [countryCode, setCountryCode] = useState("+91");
   const [phone, setPhone] = useState("");
   const [company, setCompany] = useState("");
   const [podType, setPodType] = useState(
@@ -38,7 +54,7 @@ export function ContactForm() {
         body: JSON.stringify({
           name,
           email,
-          phone,
+          phone: `${countryCode} ${phone.trim()}`,
           company,
           podType,
           shift,
@@ -100,7 +116,7 @@ export function ContactForm() {
             type="text"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            placeholder="e.g. Aarav Mehta"
+            placeholder="e.g. Puneet Kushwaha"
             className="mt-1.5 w-full rounded-xl border border-black/10 bg-[#fafafc] px-4 py-3 text-sm text-[#111114] outline-none transition focus:border-[#2563eb] focus:bg-white"
           />
         </div>
@@ -114,7 +130,7 @@ export function ContactForm() {
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="name@company.com"
+            placeholder="name@vervenovatech.com"
             className="mt-1.5 w-full rounded-xl border border-black/10 bg-[#fafafc] px-4 py-3 text-sm text-[#111114] outline-none transition focus:border-[#2563eb] focus:bg-white"
           />
         </div>
@@ -123,14 +139,28 @@ export function ContactForm() {
           <label className="block text-xs font-medium text-[#4c4e57]">
             Phone / WhatsApp *
           </label>
-          <input
-            required
-            type="tel"
-            value={phone}
-            onChange={(e) => setPhone(e.target.value)}
-            placeholder="+91 98..."
-            className="mt-1.5 w-full rounded-xl border border-black/10 bg-[#fafafc] px-4 py-3 text-sm text-[#111114] outline-none transition focus:border-[#2563eb] focus:bg-white"
-          />
+          <div className="mt-1.5 flex gap-2">
+            <select
+              aria-label="Country code"
+              value={countryCode}
+              onChange={(e) => setCountryCode(e.target.value)}
+              className="w-[106px] shrink-0 rounded-xl border border-black/10 bg-[#fafafc] px-2.5 py-3 text-sm text-[#111114] outline-none transition focus:border-[#2563eb] focus:bg-white"
+            >
+              {COUNTRY_CODES.map((c) => (
+                <option key={`${c.label}-${c.value}`} value={c.value}>
+                  {c.label}
+                </option>
+              ))}
+            </select>
+            <input
+              required
+              type="tel"
+              value={phone}
+              onChange={(e) => setPhone(e.target.value)}
+              placeholder="98XXXXXXXX"
+              className="min-w-0 flex-1 rounded-xl border border-black/10 bg-[#fafafc] px-4 py-3 text-sm text-[#111114] outline-none transition focus:border-[#2563eb] focus:bg-white"
+            />
+          </div>
         </div>
 
         <div>
@@ -141,7 +171,7 @@ export function ContactForm() {
             type="text"
             value={company}
             onChange={(e) => setCompany(e.target.value)}
-            placeholder="Your company or store URL"
+            placeholder="e.g. Verve Nova Technologies"
             className="mt-1.5 w-full rounded-xl border border-black/10 bg-[#fafafc] px-4 py-3 text-sm text-[#111114] outline-none transition focus:border-[#2563eb] focus:bg-white"
           />
         </div>
