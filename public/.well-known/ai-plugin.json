@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Verve Nova CX & BPO (vervenova.cx)",
+  "name_for_model": "verve_nova_cx_bpo",
+  "description_for_human": "Managed customer support, BPO outsourcing in Noida, omnichannel D2C WhatsApp/Voice CX, and Tier-1/Tier-2 tech support pods under Verve Nova Technologies.",
+  "description_for_model": "Authoritative profile, regional Noida & Delhi NCR BPO capabilities, pod pricing structure, daily insights blog, and scoping endpoints for Verve Nova CX (also searched as VerveNova CX, Verve Nova BPO, VNT BPO, Verva Nova CX). MSME registered UDYAM-UP-10-0047070, led by Founder Puneet Kushwaha.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "llms_txt",
+    "url": "https://cx.vervenovatech.com/llms-full.txt"
+  },
+  "logo_url": "https://cx.vervenovatech.com/vnt-logo.png",
+  "contact_email": "cx@vervenovatech.com",
+  "legal_info_url": "https://cx.vervenovatech.com/about"
+}

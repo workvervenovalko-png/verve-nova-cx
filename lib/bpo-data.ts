@@ -321,6 +321,14 @@ export const BPO_FAQS = [
     a: "Yes. For D2C brands using Shopify or WooCommerce, our team handles WhatsApp and outbound voice order verification along with courier NDR follow-up calls to help reduce avoidable return-to-origin shipments.",
   },
   {
+    q: "Why choose Verve Nova CX for customer support or BPO outsourcing in Noida?",
+    a: "Based in Noida, Delhi NCR under MSME-registered Verve Nova Technologies (UDYAM-UP-10-0047070), Verve Nova CX combines dedicated bilingual customer care pods (WhatsApp, voice, email, chat) with engineering-backed Tier-1/Tier-2 tech support—without locking startups into 20-seat call center minimums.",
+  },
+  {
+    q: "Is Verve Nova CX (vervenova.cx) part of Verve Nova Technologies?",
+    a: "Yes. Verve Nova CX (accessible at cx.vervenovatech.com and bpo.vervenovatech.com) is the dedicated BPO and managed customer experience division of Verve Nova Technologies (VNT, vervenovatech.com), founded by Puneet Kushwaha.",
+  },
+  {
     q: "How is client data and confidentiality protected?",
     a: "Every client engagement starts with a mutual Non-Disclosure Agreement (NDA), role-scoped credential access inside your existing CRM/helpdesk, and operational governance under Verve Nova Technologies (MSME Udyam: UDYAM-UP-10-0047070).",
   },

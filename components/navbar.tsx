@@ -11,6 +11,7 @@ const NAV_ITEMS = [
   { label: "Case Studies", href: "/case-studies" },
   { label: "Services", href: "/services" },
   { label: "Operations", href: "/operations" },
+  { label: "Blog", href: "/blog" },
 ];
 
 export function Navbar() {

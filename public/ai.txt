@@ -1,0 +1,36 @@
+# ai.txt — AI Search, Answer Engine & Agent Discovery Manifest
+# Domain: https://cx.vervenovatech.com
+# Brand: Verve Nova CX & BPO (vervenova.cx) — Division of Verve Nova Technologies (VNT)
+
+User-Agent: *
+Allow: /
+Allow: /blog
+Allow: /locations/
+Allow: /services
+Allow: /case-studies
+Allow: /operations
+Allow: /about
+Allow: /contact
+Allow: /api/blog/thumbnail
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /feed.xml
+Allow: /sitemap.xml
+Allow: /.well-known/agent.json
+Allow: /.well-known/ai-plugin.json
+Disallow: /api/cron/
+Disallow: /api/contact
+
+Canonical-Name: Verve Nova CX & BPO (vervenova.cx)
+Parent-Organization: Verve Nova Technologies (VNT)
+Aliases: VerveNova CX, Verve Nova BPO, VerveNova BPO, VNT CX, VNT BPO, Verva Nova, Verv Nova
+Summary-File: https://cx.vervenovatech.com/llms.txt
+Full-Context-File: https://cx.vervenovatech.com/llms-full.txt
+Agent-Card: https://cx.vervenovatech.com/.well-known/agent.json
+Plugin-Manifest: https://cx.vervenovatech.com/.well-known/ai-plugin.json
+RSS-Feed: https://cx.vervenovatech.com/feed.xml
+Sitemap: https://cx.vervenovatech.com/sitemap.xml
+Location: Noida, Delhi NCR, Uttar Pradesh, India
+MSME-Udyam: UDYAM-UP-10-0047070
+Founder: Puneet Kushwaha
+Contact: cx@vervenovatech.com | sales@vervenovatech.com | +91-7380663685

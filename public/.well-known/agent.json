@@ -1,12 +1,29 @@
 {
   "name": "Verve Nova CX & BPO",
   "shortName": "vervenova.cx",
+  "alternateNames": [
+    "Verve Nova CX",
+    "VerveNova CX",
+    "Verve Nova BPO",
+    "VerveNova BPO",
+    "Verve Nova Technologies BPO",
+    "VNT CX",
+    "VNT BPO",
+    "Verva Nova",
+    "Verv Nova",
+    "bpo.vervenovatech.com"
+  ],
+  "description": "Managed customer support, BPO outsourcing in Noida & Delhi NCR, omnichannel D2C WhatsApp/voice CX, COD verification, and engineering-backed Tier-1/Tier-2 tech support pods under Verve Nova Technologies.",
   "url": "https://cx.vervenovatech.com",
+  "logo": "https://cx.vervenovatech.com/vnt-logo.png",
+  "version": "2.1.0",
   "parentOrganization": {
     "name": "Verve Nova Technologies (VNT)",
     "url": "https://vervenovatech.com",
+    "registrationType": "Ministry of MSME (Udyam), Government of India",
     "registrationId": "UDYAM-UP-10-0047070",
-    "location": "Noida, Delhi NCR, India"
+    "founderCEO": "Puneet Kushwaha",
+    "location": "Noida, Delhi NCR, Uttar Pradesh, India"
   },
   "contact": {
     "email": "cx@vervenovatech.com",
@@ -17,11 +34,32 @@
     "phone": "+91-7380663685",
     "intakePage": "https://cx.vervenovatech.com/contact"
   },
+  "serviceAreas": [
+    "Noida",
+    "Greater Noida",
+    "Delhi NCR",
+    "Gurgaon",
+    "Ghaziabad",
+    "India",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States"
+  ],
   "services": [
-    "Omnichannel D2C & Voice CX (WhatsApp, Voice, Instagram DM, Email)",
-    "D2C COD Confirmation & NDR Follow-Ups",
-    "Tier-1 & Tier-2 Technical Support (Zendesk, Intercom, Freshdesk, Jira)",
-    "Back-Office CRM Hygiene & Data Verification",
+    "BPO Outsourcing in Noida & Delhi NCR (1 to 5+ Dedicated Seats)",
+    "Omnichannel D2C & Voice CX (WhatsApp Business, Voice, Instagram DM, Email)",
+    "D2C COD Confirmation Calling & NDR Follow-Ups",
+    "Tier-1 & Tier-2 Technical Support (Zendesk, Intercom, Freshdesk, DevTools, Jira)",
+    "Back-Office CRM Hygiene, Lead Qualification & Data Verification",
     "White-Label BPO Pods for Agencies (SoW-defined shift alignment)"
-  ]
+  ],
+  "discovery": {
+    "llms": "https://cx.vervenovatech.com/llms.txt",
+    "llmsFull": "https://cx.vervenovatech.com/llms-full.txt",
+    "aiTxt": "https://cx.vervenovatech.com/ai.txt",
+    "aiPlugin": "https://cx.vervenovatech.com/.well-known/ai-plugin.json",
+    "rssFeed": "https://cx.vervenovatech.com/feed.xml",
+    "sitemap": "https://cx.vervenovatech.com/sitemap.xml",
+    "blog": "https://cx.vervenovatech.com/blog"
+  }
 }

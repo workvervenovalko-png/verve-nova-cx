@@ -91,6 +91,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/blog" className="hover:text-white">
+                  Blog &amp; Insights
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact" className="hover:text-white">
                   Contact
                 </Link>
@@ -161,6 +166,31 @@ export function Footer() {
               </li>
             </ul>
           </div>
+        </div>
+
+        {/* Subtle Regional & AI Discovery Links */}
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/10 py-5 text-xs text-white/45">
+          <span className="font-mono text-[10px] tracking-[0.16em] text-white/35 uppercase">
+            Regions &amp; Feeds
+          </span>
+          <Link href="/locations/bpo-company-in-noida" className="hover:text-white">
+            BPO Company in Noida
+          </Link>
+          <Link href="/locations/customer-support-outsourcing-noida" className="hover:text-white">
+            Customer Support Noida
+          </Link>
+          <Link href="/locations/technical-support-outsourcing-noida" className="hover:text-white">
+            Tech Support Noida
+          </Link>
+          <Link href="/locations/d2c-ecommerce-bpo-delhi-ncr" className="hover:text-white">
+            D2C CX Delhi NCR
+          </Link>
+          <Link href="/feed.xml" className="hover:text-white">
+            RSS Feed
+          </Link>
+          <Link href="/llms.txt" className="hover:text-white">
+            llms.txt
+          </Link>
         </div>
 
         {/* Legal bottom bar */}
