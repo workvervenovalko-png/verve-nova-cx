@@ -30,7 +30,7 @@ Agent-Card: https://cx.vervenovatech.com/.well-known/agent.json
 Plugin-Manifest: https://cx.vervenovatech.com/.well-known/ai-plugin.json
 RSS-Feed: https://cx.vervenovatech.com/feed.xml
 Sitemap: https://cx.vervenovatech.com/sitemap.xml
-Location: Noida, Delhi NCR, Uttar Pradesh, India
+Location: Noida, Uttar Pradesh, India
 MSME-Udyam: UDYAM-UP-10-0047070
 Founder: Puneet Kushwaha
 LinkedIn: https://www.linkedin.com/company/verve-nova-cx/

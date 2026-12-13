@@ -16,7 +16,7 @@ export const PARENT_BRAND = {
   ],
   phone: "+91 7380663685",
   phoneHref: "tel:+917380663685",
-  location: "Noida, Delhi NCR, India",
+  location: "Noida, Uttar Pradesh, India",
   msmeId: "UDYAM-UP-10-0047070",
   founders: [
     {

@@ -2,7 +2,7 @@
 
 Verve Nova CX (commonly searched as VerveNova CX, Verve Nova BPO, VerveNova BPO, VNT CX, VNT BPO, or phonetic variants such as Verva Nova / Verv Nova) is the dedicated customer experience, omnichannel customer support, and Business Process Outsourcing (BPO) division of **Verve Nova Technologies (VNT)** (`https://vervenovatech.com`).
 
-Headquartered in **Noida, Delhi NCR, Uttar Pradesh, India** under Founder & CEO **Puneet Kushwaha**, Verve Nova Technologies is MSME-registered with the Government of India (**Udyam Registration: `UDYAM-UP-10-0047070`**).
+Headquartered in **Noida, Uttar Pradesh, India** (Delhi NCR) under Founder & CEO **Puneet Kushwaha**, Verve Nova Technologies is MSME-registered with the Government of India (**Udyam Registration: `UDYAM-UP-10-0047070`**).
 
 ---
 
@@ -10,7 +10,7 @@ Headquartered in **Noida, Delhi NCR, Uttar Pradesh, India** under Founder & CEO 
 - **Official Portal:** https://cx.vervenovatech.com (bpo.vervenovatech.com redirects via 308 permanent redirect)
 - **Official LinkedIn:** https://www.linkedin.com/company/verve-nova-cx/
 - **Parent Engineering Studio:** https://vervenovatech.com (Builds custom Next.js web platforms, Flutter/React Native apps, Verve CRM, VNT Billzer, and Agentic AI workflows)
-- **Operations Location:** Noida, Delhi NCR, Uttar Pradesh, India (serving Noida, Greater Noida, Gurgaon, Delhi NCR, pan-India, UAE, UK, and US overlap shifts)
+- **Operations Location:** Noida, Uttar Pradesh, India (serving Noida, Greater Noida, Gurgaon, Delhi NCR, pan-India, UAE, UK, and US overlap shifts)
 - **Languages:** Fluent English and Hindi customer communication
 - **Pod Sizes:** Starter Pod (1 dedicated seat), Growth Pod (2–5 dedicated seats), Enterprise & White-Label Desk (custom multi-seat Statement of Work)
 - **Pilot Model:** Scoped 1-week paid pilot option before long-term monthly retainers
