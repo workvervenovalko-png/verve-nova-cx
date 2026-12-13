@@ -4,8 +4,14 @@ import { SelectedWork } from "@/components/sections/selected-work";
 import { CapabilitiesSection } from "@/components/sections/capabilities-section";
 import { PricingSection } from "@/components/sections/pricing-section";
 import { OperationsAndFaq } from "@/components/sections/faq-and-stack";
+import { LatestBlogsSection } from "@/components/sections/latest-blogs-section";
+import { getPublicCxBlogs } from "@/lib/blogs";
 
-export default function HomePage() {
+export const revalidate = 300;
+
+export default async function HomePage() {
+  const latestBlogs = (await getPublicCxBlogs()).slice(0, 3);
+
   return (
     <>
       <HeroSection />
@@ -14,6 +20,7 @@ export default function HomePage() {
       <CapabilitiesSection />
       <PricingSection />
       <OperationsAndFaq />
+      <LatestBlogsSection posts={latestBlogs} />
     </>
   );
 }
