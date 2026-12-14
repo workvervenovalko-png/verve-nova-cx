@@ -198,6 +198,15 @@ export function Footer() {
                   LinkedIn
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
+                <a
+                  href="https://www.outsourceaccelerator.com/company/verve-nova-cx-verve-nova-technologies/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-white/65 transition-colors hover:text-[#38bdf8]"
+                >
+                  Outsource Accelerator
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
               </li>
             </ul>
           </div>
