@@ -113,6 +113,7 @@ export default function RootLayout({
           PARENT_BRAND.parentUrl,
           "https://bpo.vervenovatech.com",
           "https://www.linkedin.com/company/verve-nova-cx/",
+          "https://www.outsourceaccelerator.com/company/verve-nova-cx-verve-nova-technologies/",
         ],
         contactPoint: [
           {

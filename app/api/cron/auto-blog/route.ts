@@ -1,6 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import { generateAndPublishCxAutoBlog } from "@/lib/auto-blog";
 
+export const dynamic = "force-dynamic";
+export const maxDuration = 60;
+
 function isAuthorized(req: NextRequest): boolean {
   const cronSecret = process.env.CRON_SECRET;
   if (!cronSecret) {
