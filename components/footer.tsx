@@ -208,6 +208,14 @@ export function Footer() {
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               </li>
+              <li className="pt-1">
+                <div
+                  className="[&_a]:inline-flex [&_a]:items-center [&_a]:rounded-lg [&_a]:bg-white/95 [&_a]:px-2.5 [&_a]:py-1.5 [&_a]:opacity-90 [&_a]:transition-opacity [&_a:hover]:opacity-100 [&_img]:h-5 [&_img]:w-auto"
+                  dangerouslySetInnerHTML={{
+                    __html: `<a href="https://techbehemoths.com/company/verve-nova-technologies-vnt" target="_blank" rel="noopener" data-techbehemoths-verification><img src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg" alt="TechBehemoths Verification" /></a>`,
+                  }}
+                />
+              </li>
             </ul>
           </div>
 
